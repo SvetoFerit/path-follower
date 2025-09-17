@@ -1,0 +1,1 @@
+{"version":3,"file":"validation.d.ts","sourceRoot":"","sources":["../src/validation.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,YAAY,EAAE,gBAAgB,EAAE,QAAQ,EAAE,MAAM,SAAS,CAAC;AAEnE,eAAO,MAAM,WAAW,GAAI,KAAK,YAAY,KAAG,gBAsB/C,CAAC;AAEF,eAAO,MAAM,kBAAkB,GAAI,KAAK,YAAY,KAAG,QAAQ,EAY9D,CAAC;AAEF,eAAO,MAAM,gBAAgB,GAAI,KAAK,YAAY,KAAG,QAAQ,EAY5D,CAAC"}
